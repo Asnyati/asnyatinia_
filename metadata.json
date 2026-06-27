@@ -1,0 +1,6 @@
+{
+  "name": "Pelaporan & Dokumentasi Proyek",
+  "description": "Modul digital pencatatan progres pekerjaan, pengunggahan foto bukti lapangan, dan validasi laporan pembangunan jalan, jembatan, dan fasilitas umum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
